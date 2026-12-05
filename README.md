@@ -13,6 +13,7 @@ Chaque app lit `https://raw.githubusercontent.com/JIXTER-ZONIEF/app-config/main/
 | `androidStoreUrl` / `iosStoreUrl` | string\|null | Liens store (bouton de l'écran de blocage). |
 | `forceUpdate` | bool | Kill-switch : force la MAJ même au-dessus du seuil tant que `buildNumber < latestBuild`. **⚠️ iOS : voir garde-fou ops#765 ci-dessous avant de remettre à `true`.** |
 | `message` | {fr,en,es,zh…} | Message affiché (fallback intégré côté app). **Une clé par langue réellement livrée par l'app** (cf garde-fou ci-dessous). |
+| `livre.url` | string (facultatif) | Lien court du livre d'entraînement papier ouvert par l'entrée « Le livre d'entraînement » (ops#3982). Https sur le domaine de l'app seulement (jixter.fr pour Prise en charge), sinon l'app garde son lien embarqué. Changer d'édition = repointer ce lien, sans nouvelle version. |
 
 ## Pour forcer une montée de version
 
