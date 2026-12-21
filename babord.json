@@ -6,5 +6,8 @@
   "forceUpdate": false,
   "message": {
     "fr": "Une nouvelle version de Bâbord est nécessaire pour continuer. Mettez l'app à jour depuis le store."
+  },
+  "livre": {
+    "url": "https://jixter.fr/Tt2Ofwu"
   }
 }
