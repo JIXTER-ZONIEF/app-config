@@ -1,0 +1,10 @@
+{
+  "minSupportedBuild": 1,
+  "latestBuild": 1,
+  "androidStoreUrl": "https://play.google.com/store/apps/details?id=fr.jixter.legajito",
+  "iosStoreUrl": "https://apps.apple.com/app/id6850923812",
+  "forceUpdate": false,
+  "message": {
+    "es": "Hace falta una versión nueva de Legajito para continuar. Actualiza la aplicación desde la tienda."
+  }
+}
