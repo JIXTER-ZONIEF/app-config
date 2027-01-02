@@ -1,0 +1,13 @@
+{
+  "minSupportedBuild": 1,
+  "latestBuild": 1,
+  "androidStoreUrl": "https://play.google.com/store/apps/details?id=fr.jixter.maisproochentest",
+  "iosStoreUrl": "https://apps.apple.com/app/id6855292808",
+  "forceUpdate": false,
+  "message": {
+    "fr": "Une nouvelle version est nécessaire pour continuer. Mettez l'application à jour depuis le store.",
+    "en": "A new version is needed to continue. Please update the app from the store.",
+    "de": "Zum Fortfahren ist eine neue Version nötig. Bitte aktualisieren Sie die App im Store.",
+    "pt": "É necessária uma nova versão para continuar. Atualize a aplicação na loja."
+  }
+}
